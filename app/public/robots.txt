@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leukerbad-quellenzauber.higgsfield.app/sitemap.xml

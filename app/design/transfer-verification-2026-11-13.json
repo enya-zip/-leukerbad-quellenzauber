@@ -1,0 +1,9 @@
+{
+  "testedAt": "2026-11-13T13:51:43.481Z",
+  "scope": "Local UI with test profile unlocking mission 5; all pours and transfers via real input",
+  "result": {
+    "phase": "won",
+    "score": 2930,
+    "moves": 19
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "testedAt": "2026-11-13T13:47:52.101Z",
+  "testScope": "Local UI with simulated authoritative WebSocket, no public backend verification",
+  "errors": [],
+  "first": {
+    "phase": "won",
+    "score": 3140,
+    "moves": 12
+  },
+  "second": {
+    "phase": "won",
+    "score": 3020,
+    "moves": 16
+  },
+  "trainingTouch": true,
+  "independentMusic": {
+    "music": true,
+    "sfx": false,
+    "musicPaused": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

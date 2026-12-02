@@ -1,0 +1,34 @@
+[
+  {
+    "index": 2,
+    "job_id": "852f57bd-e004-4fd9-b6f8-c1f61809fd6c",
+    "status": "completed",
+    "type": "image",
+    "model": "gpt_image_2",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134556_852f57bd-e004-4fd9-b6f8-c1f61809fd6c.png"
+  },
+  {
+    "index": 6,
+    "job_id": "f605e674-1b52-4698-ab3a-140ab706ea2c",
+    "status": "completed",
+    "type": "audio",
+    "model": "sonilo_music",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134626_f605e674-1b52-4698-ab3a-140ab706ea2c.m4a"
+  },
+  {
+    "index": 10,
+    "job_id": "ec9da99c-280b-4ca6-b9ca-c1c87251c641",
+    "status": "completed",
+    "type": "audio",
+    "model": "mirelo_text_to_audio",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134633_ec9da99c-280b-4ca6-b9ca-c1c87251c641.mp3"
+  },
+  {
+    "index": 14,
+    "job_id": "8b80bb92-5460-42ce-b9a0-dc91e8df0004",
+    "status": "completed",
+    "type": "image",
+    "model": "nano_banana_flash",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_141356_8b80bb92-5460-42ce-b9a0-dc91e8df0004.png"
+  }
+]

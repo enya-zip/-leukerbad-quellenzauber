@@ -1,0 +1,1 @@
+Successful deployment; anonymous Chromium navigation redirects to Higgsfield sign-in. New version local UI passed two full rounds and the transfer-only fifth level, with pure solutions for all 24 levels. Public score persistence could not be tested. Screens are local rebuilt version.
